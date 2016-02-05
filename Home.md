@@ -1,10 +1,1 @@
-Manual Installation
-
-```fish
-git clone https://github.com/bucaran/shark
-cd shark
-source shark.fish
-for i in (seq 42); random; end | shark
-$ ▃▆▅▁▇▂▇▂▆▅▅▆▆▂▄▇▂▁▇▅▄▅▁▂▃▄█▃▇▄▃▁▆▇▇▁▁▁▄▅▂▇
-```
-
+![Shark](https://cloud.githubusercontent.com/assets/8317250/12855461/eefe0a90-cc82-11e5-9ff4-0d72b20027eb.png
